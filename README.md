@@ -2,11 +2,6 @@
 
 A modern Learning Management System (LMS) built using the MERN stack that enables instructors to create and manage courses while allowing students to purchase, access, and track their learning progress.
 
----
-
-## 🚀 Live Demo
-
-🔗 https://your-live-demo.vercel.app](https://edtech-frontend.onrender.com/
 
 ---
 
@@ -238,12 +233,4 @@ Through this project I gained practical experience in:
 
 ---
 
-# 👨‍💻 Author
 
-**Mohammad Hamza**
-
-GitHub: https://github.com/Hamza9-86
-
-LinkedIn: https://linkedin.com/in/hamza013
-
-Email: hamzazafar013@gmail.com
